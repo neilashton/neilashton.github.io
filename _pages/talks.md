@@ -12,9 +12,18 @@ nav_order: 4
 </div>
 
 <div class="talks-timeline">
+  <section aria-labelledby="talks-2027">
+    <h2 id="talks-2027">2027 — upcoming</h2>
+    <ul class="talk-list">
+      <li><time datetime="2027-04">April</time><div><strong>4th ERCOFTAC Workshop on Machine Learning for Fluid Dynamics (ML4Fluids 2027), Florence — invited keynote</strong><span>When Language Meets Physics: Combining LLMs and Physics AI Foundation Models for Fluid Dynamics</span><a href="https://www.ercoftac.org/ml4fluids/keynote-speakers/neil-ashton/">Keynote details <span aria-hidden="true">↗</span></a></div></li>
+      <li><time datetime="2027-04-07">7 April</time><div><strong>13th European Combustion Meeting (ECM 2027), Barcelona — invited keynote</strong><span>AI and surrogate modelling for combustion science and engineering (title to be confirmed)</span><a href="https://ecm2027.eu/">Event page <span aria-hidden="true">↗</span></a></div></li>
+    </ul>
+  </section>
+
   <section aria-labelledby="talks-2026">
     <h2 id="talks-2026">2026</h2>
     <ul class="talk-list">
+      <li><time datetime="2026-11">November</time><div><strong>Siemens Internal Research Seminar Series — invited seminar</strong><span>Scaling AI for High-Fidelity CFD — Data, Models and Agents</span></div></li>
       <li><time datetime="2026-09-14">September</time><div><strong>1st Engineering CCP Conference, Oxford — keynote</strong><span>Perspectives on Accelerated Computing and Machine Learning for Engineering Simulation</span><a href="https://ccp-wsi.ac.uk/events/ccpconference/oxford2026-programme/">Event programme <span aria-hidden="true">↗</span></a> · <a href="{{ '/assets/pdf/ccp2026-keynote-ashton.pdf' | relative_url }}">Slides (PDF)</a></div></li>
       <li><time datetime="2026-07">July</time><div><strong>SIGGRAPH 2026 — sponsored keynote</strong><span>NVIDIA | Next Era of Graphics — Neural Rendering, World Models, and Simulation</span><a href="https://s2026.siggraph.org/siggraph-2026-announces-sponsored-keynote-presentations-showcasing-the-future-of-graphics-ai-and-simulation/">Event page <span aria-hidden="true">↗</span></a></div></li>
       <li><time datetime="2026-05">May</time><div><strong>University of Oxford Mathematical Institute Seminar Series</strong><span>Towards a Foundation Model for Computational Engineering: Opportunities, Challenges, and Novel Scaling Laws</span><a href="https://www.maths.ox.ac.uk/node/80517">Event page <span aria-hidden="true">↗</span></a></div></li>

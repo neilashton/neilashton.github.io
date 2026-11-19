@@ -72,6 +72,22 @@ featured_publications:
     url: https://doi.org/10.1016/j.compfluid.2016.01.008
     summary: A systematic comparison of turbulence-modelling approaches for the Ahmed and DrivAer automotive configurations.
 featured_talks:
+  - year: "2027"
+    kind: Invited keynote · upcoming
+    host: ML4Fluids 2027, Florence
+    title: "When Language Meets Physics: Combining LLMs and Physics AI Foundation Models for Fluid Dynamics"
+    url: https://www.ercoftac.org/ml4fluids/keynote-speakers/neil-ashton/
+    link_label: Keynote details
+  - year: "2027"
+    kind: Invited keynote · upcoming
+    host: 13th European Combustion Meeting (ECM 2027), Barcelona
+    title: AI and surrogate modelling for combustion science and engineering (title to be confirmed)
+    url: https://ecm2027.eu/
+    link_label: Event page
+  - year: "2026"
+    kind: Invited seminar
+    host: Siemens Internal Research Seminar Series
+    title: Scaling AI for High-Fidelity CFD — Data, Models and Agents
   - year: "2026"
     kind: Keynote
     host: 1st Engineering CCP Conference, Oxford
