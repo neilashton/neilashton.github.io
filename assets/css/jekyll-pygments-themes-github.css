@@ -1,4 +1,8 @@
-/* https://github.com/jwarby/jekyll-pygments-themes */ /* Comment */ /* Error */
+/* https://github.com/jwarby/jekyll-pygments-themes */
+.highlight .c {
+  color: #999988;
+  font-style: italic;
+} /* Comment */ /* Error */
 .highlight .k {
   color: #000000;
   font-weight: bold;
@@ -22,14 +26,21 @@
 } /* Literal.String */ /* Name.Attribute */ /* Name.Builtin */ /* Name.Class */
 .highlight .no {
   color: #008080;
-} /* Name.Constant */ /* Name.Decorator */ /* Name.Entity */ /* Name.Exception */ /* Name.Function */
+} /* Name.Constant */ /* Name.Decorator */ /* Name.Entity */
+.highlight .ne {
+  color: #990000;
+  font-weight: bold;
+} /* Name.Exception */ /* Name.Function */
 .highlight .nl {
   color: #990000;
   font-weight: bold;
 } /* Name.Label */ /* Name.Namespace */ /* Name.Tag */ /* Name.Variable */ /* Operator.Word */
 .highlight .w {
   color: #bbbbbb;
-} /* Text.Whitespace */ /* Literal.Number.Float */ /* Literal.Number.Hex */ /* Literal.Number.Integer */
+} /* Text.Whitespace */ /* Literal.Number.Float */ /* Literal.Number.Hex */
+.highlight .mi {
+  color: #009999;
+} /* Literal.Number.Integer */
 .highlight .mo {
   color: #009999;
 } /* Literal.Number.Oct */ /* Literal.String.Backtick */ /* Literal.String.Char */ /* Literal.String.Doc */ /* Literal.String.Double */
