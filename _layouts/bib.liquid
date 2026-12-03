@@ -69,12 +69,10 @@
           {% unless forloop.first %}, {% endunless %}
           {% if author_is_self -%}
             <strong class="author-self">
-              {{- author.first }}
-              {{ clean_last_name -}}
+              {{- author.first }} {{ author.prefix }} {{ clean_last_name }} {{ author.suffix -}}
             </strong>
           {%- else -%}
-            {{- author.first }}
-            {{ clean_last_name -}}
+            {{- author.first }} {{ author.prefix }} {{ clean_last_name }} {{ author.suffix -}}
           {%- endif %}
         {% endfor %}
       </span>
@@ -88,8 +86,7 @@
           <span>
             {% for author in entry.author_array offset: visible_author_count %}
               {% unless forloop.first %}, {% endunless -%}
-              {{- author.first }}
-              {{ author.last }}
+              {{- author.first }} {{ author.prefix }} {{ author.last }} {{ author.suffix }}
             {% endfor %}
           </span>
         </details>
