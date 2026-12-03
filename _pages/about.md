@@ -36,6 +36,12 @@ featured_work:
     link_label: NASA Ames talk
 featured_publications:
   - year: "2026"
+    title: "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation"
+    authors: Benjamin Holzschuh et al.
+    venue: arXiv preprint
+    url: https://arxiv.org/abs/2612.04257
+    summary: A foundation model that predicts full-vehicle deformation in frontal crashes and adapts to finer simulation meshes with fewer training examples.
+  - year: "2026"
     title: "HiLiftAeroML: High-Fidelity Computational Fluid Dynamics Dataset for High-Lift Aircraft Aerodynamics"
     authors: Neil Ashton et al.
     venue: arXiv preprint
