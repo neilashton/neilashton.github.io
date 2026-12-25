@@ -1,6 +1,9 @@
 ---
 ---
 {% assign primary_url = null %}
+{% if entry.arxiv %}
+  {% assign preprint_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
+{% endif %}
 {% if entry.html %}
   {% if entry.html contains '://' %}
     {% assign primary_url = entry.html %}
@@ -12,7 +15,7 @@
 {% elsif entry.url %}
   {% assign primary_url = entry.url %}
 {% elsif entry.arxiv %}
-  {% assign primary_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
+  {% assign primary_url = preprint_url %}
 {% elsif entry.pdf %}
   {% if entry.pdf contains '://' %}
     {% assign primary_url = entry.pdf %}
@@ -58,29 +61,22 @@
       {% endif %}
 
       <span>
-        {% for author in entry.author_array limit: visible_author_count %}
-          {% assign clean_last_name = author.last | remove: '¶' | remove: '&' | remove: '*' | remove: '†' | remove: '^' %}
-          {% assign author_is_self = false %}
-          {% if clean_last_name == 'Ashton' %}
-            {% if author.first == 'Neil' or author.first == 'N.' or author.first == 'N' %}
-              {% assign author_is_self = true %}
-            {% endif %}
-          {% endif %}
-          {% unless forloop.first %}, {% endunless %}
-          {% if author_is_self -%}
-            <strong class="author-self">
-              {{- author.first }}
-              {{ author.prefix }}
-              {{ clean_last_name }}
-              {{ author.suffix -}}
-            </strong>
+        {%- for author in entry.author_array limit: visible_author_count -%}
+          {%- assign clean_last_name = author.last | remove: '¶' | remove: '&' | remove: '*' | remove: '†' | remove: '^' -%}
+          {%- assign author_is_self = false -%}
+          {%- if clean_last_name == 'Ashton' -%}
+            {%- if author.first == 'Neil' or author.first == 'N.' or author.first == 'N' -%}
+              {%- assign author_is_self = true -%}
+            {%- endif -%}
+          {%- endif -%}
+          {%- capture author_name %}{{ author.first }} {{ author.prefix }} {{ clean_last_name }} {{ author.suffix }}{% endcapture -%}
+          {%- unless forloop.first %}, {% endunless -%}
+          {%- if author_is_self -%}
+            <strong class="author-self">{{ author_name | strip }}</strong>
           {%- else -%}
-            {{- author.first }}
-            {{ author.prefix }}
-            {{ clean_last_name }}
-            {{ author.suffix -}}
-          {%- endif %}
-        {% endfor %}
+            {{ author_name | strip }}
+          {%- endif -%}
+        {%- endfor -%}
       </span>
 
       {% assign hidden_author_count = author_count | minus: visible_author_count %}
@@ -90,13 +86,11 @@
             {{ hidden_author_count }} more author{% if hidden_author_count != 1 %}s{% endif %}
           </summary>
           <span>
-            {% for author in entry.author_array offset: visible_author_count %}
-              {% unless forloop.first %}, {% endunless -%}
-              {{- author.first }}
-              {{ author.prefix }}
-              {{ author.last }}
-              {{ author.suffix }}
-            {% endfor %}
+            {%- for author in entry.author_array offset: visible_author_count -%}
+              {%- capture author_name %}{{ author.first }} {{ author.prefix }} {{ author.last }} {{ author.suffix }}{% endcapture -%}
+              {%- unless forloop.first %}, {% endunless -%}
+              {{ author_name | strip }}
+            {%- endfor -%}
           </span>
         </details>
       {% endif %}
@@ -125,6 +119,9 @@
     <div class="publication-links" role="group" aria-label="Links for {{ entry.title | strip_html | escape }}">
       {% if primary_url %}
         <a class="publication-button" href="{{ primary_url }}">Paper</a>
+      {% endif %}
+      {% if entry.arxiv and primary_url != preprint_url %}
+        <a class="publication-button" href="{{ preprint_url }}" aria-label="Preprint on arXiv:{{ entry.arxiv }}">arXiv:{{ entry.arxiv }}</a>
       {% endif %}
       {% if entry.abstract %}
         <button

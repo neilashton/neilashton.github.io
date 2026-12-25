@@ -1,4 +1,4 @@
-updated: October 2026
+updated: December 2026
 
 summary: >-
   Computational engineering researcher and technical leader working at the
@@ -152,6 +152,12 @@ professional_standing:
 
 publications:
   - year: "2026"
+    authors: Neil Ashton, Johannes Brandstetter, and Siddhartha Mishra
+    title: A forward look on AI foundation models in computational fluid dynamics
+    venue: Nature Machine Intelligence
+    url: https://doi.org/10.1038/s42256-026-01342-5
+
+  - year: "2026"
     authors: Neil Ashton, Paul Batten, Andrew Cary, Kevin Holst, and Vangelis Skaperdas
     title: "High-Lift Prediction Workshop 5: Hybrid RANS/LES Technology Focus Group Summary"
     venue: Journal of Aircraft, 1–18
@@ -159,15 +165,9 @@ publications:
 
   - year: "2026"
     authors: Neil Ashton et al.
-    title: "HiLiftAeroML: High-Fidelity Computational Fluid Dynamics Dataset for High-Lift Aircraft Aerodynamics"
+    title: "HiLiftAeroML: A High-Fidelity Computational Fluid Dynamics Dataset for High-Lift Aircraft Aerodynamics"
     venue: arXiv preprint
     url: https://arxiv.org/abs/2605.19565
-
-  - year: "2025"
-    authors: Neil Ashton, Johannes Brandstetter, and Siddhartha Mishra
-    title: "Fluid Intelligence: A Forward Look on AI Foundation Models in Computational Fluid Dynamics"
-    venue: arXiv preprint
-    url: https://arxiv.org/abs/2511.20455
 
   - year: "2024"
     authors: Neil Ashton et al.

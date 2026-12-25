@@ -52,6 +52,16 @@ publication_search: true
     <div class="scholarly-output-list">
       <article class="scholarly-output">
         <p class="scholarly-output-type">Dataset · 2026</p>
+        <h3><a href="https://doi.org/10.6084/m9.figshare.33993865">HiLiftAeroML: score reproduction and paper checkpoints</a></h3>
+        <p>Model checkpoints and files for reproducing the benchmark scores · DOI 10.6084/m9.figshare.33993865</p>
+      </article>
+      <article class="scholarly-output">
+        <p class="scholarly-output-type">Software · 2026</p>
+        <h3><a href="https://doi.org/10.5281/zenodo.22856256">Fluid Intelligence CFD Scaling</a></h3>
+        <p>Code for reproducing the simulation and training cost estimates in Nature Machine Intelligence · DOI 10.5281/zenodo.22856256</p>
+      </article>
+      <article class="scholarly-output">
+        <p class="scholarly-output-type">Dataset · 2026</p>
         <h3><a href="https://doi.org/10.57967/hf/7644">WindsorML dataset</a></h3>
         <p>Open high-fidelity automotive-aerodynamics data · DOI 10.57967/hf/7644</p>
       </article>

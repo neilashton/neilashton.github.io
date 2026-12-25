@@ -27,7 +27,7 @@ Ashton2026a:
   source: https://arc.aiaa.org/doi/pdf/10.2514/6.2026-0042
   figure: "PDF p. 7, Figure 4 — solution-grid distribution"
 
-Ashton2025:
+ashton2026foundation:
   preview: fluid-intelligence.png
   source: https://arxiv.org/pdf/2511.20455
   figure: "PDF p. 24, Figure 3a-b — data-generation and training-cost scaling"

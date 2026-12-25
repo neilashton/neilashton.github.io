@@ -26,9 +26,9 @@ featured_work:
     link_label: Project website
   - kicker: Foundation models
     title: Fluid Intelligence
-    url: https://arxiv.org/abs/2511.20455
-    description: A research perspective and scaling analysis for foundation models in computational fluid dynamics, including the respective costs of data generation and model training.
-    link_label: Paper
+    url: https://doi.org/10.1038/s42256-026-01342-5
+    description: How much computing power does it take to build a foundation model for fluid dynamics? We estimate how the answer changes with simulation fidelity and the amount of data used for training.
+    link_label: Read in Nature Machine Intelligence
   - kicker: Agentic engineering
     title: Agentic computational engineering
     url: https://www.nas.nasa.gov/pubs/ams/2026/04-09-26.html
@@ -36,23 +36,23 @@ featured_work:
     link_label: NASA Ames talk
 featured_publications:
   - year: "2026"
+    title: A forward look on AI foundation models in computational fluid dynamics
+    authors: Neil Ashton, Johannes Brandstetter, and Siddhartha Mishra
+    venue: Nature Machine Intelligence
+    url: https://doi.org/10.1038/s42256-026-01342-5
+    summary: We estimate when generating CFD data costs more than training the model, and how that balance shifts when simulations resolve changes over time.
+  - year: "2026"
     title: "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation"
     authors: Benjamin Holzschuh et al.
     venue: arXiv preprint
     url: https://arxiv.org/abs/2612.04257
     summary: A foundation model that predicts full-vehicle deformation in frontal crashes and adapts to finer simulation meshes with fewer training examples.
   - year: "2026"
-    title: "HiLiftAeroML: High-Fidelity Computational Fluid Dynamics Dataset for High-Lift Aircraft Aerodynamics"
+    title: "HiLiftAeroML: A High-Fidelity Computational Fluid Dynamics Dataset for High-Lift Aircraft Aerodynamics"
     authors: Neil Ashton et al.
     venue: arXiv preprint
     url: https://arxiv.org/abs/2605.19565
     summary: An open high-fidelity dataset comprising 1,800 samples across 180 geometry variants and ten angles of attack.
-  - year: "2025"
-    title: "Fluid Intelligence: A Forward Look on AI Foundation Models in Computational Fluid Dynamics"
-    authors: Neil Ashton, Johannes Brandstetter, and Siddhartha Mishra
-    venue: arXiv preprint
-    url: https://arxiv.org/abs/2511.20455
-    summary: Develops a CFD-specific scaling law and estimates the data-generation and training costs of foundation models.
   - year: "2024"
     title: "WindsorML: High-Fidelity Computational Fluid Dynamics Dataset for Automotive Aerodynamics"
     authors: Neil Ashton et al.
